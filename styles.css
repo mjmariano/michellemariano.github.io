@@ -1,21 +1,11 @@
-/* Colors follow the system appearance. */
+/* Colors: warm white, always (no dark mode). */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --paper: #fbf9f3;
   --ink: #1a2231;
   --soft: #4f5864;
   --rule: #c8c7c0;
   --blue: #1647ad;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #202124;
-    --ink: #faf5ec;
-    --soft: #c4c7ce;
-    --rule: #4e5052;
-    --blue: #94bbff;
-  }
 }
 
 body {
