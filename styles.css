@@ -307,6 +307,15 @@ body {
   text-underline-offset: 4px;
 }
 
+#mm-editorial .intro {
+  max-width: 62ch;
+  margin: -6px 0 clamp(22px, 2.6cqw, 32px);
+  font-size: clamp(15px, 1.5cqw, 18px);
+  line-height: 1.54;
+  color: var(--soft);
+  text-wrap: pretty;
+}
+
 /* Further reading */
 #mm-editorial .further {
   margin: clamp(30px, 4.6cqw, 56px) 0 clamp(42px, 5.3cqw, 66px);
@@ -329,6 +338,55 @@ body {
 
 #mm-editorial .further li:last-child {
   border-bottom: 1px solid var(--rule);
+}
+
+#mm-editorial .more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 10px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--blue);
+  font: 500 clamp(14px, 1.44cqw, 16px)/1.4 var(--sans);
+}
+
+#mm-editorial .more summary::-webkit-details-marker {
+  display: none;
+}
+
+#mm-editorial .more summary:hover,
+#mm-editorial .more summary:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+}
+
+#mm-editorial .more summary:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+#mm-editorial .more summary .arrow {
+  transform: rotate(135deg);
+}
+
+#mm-editorial .more[open] summary .arrow {
+  transform: rotate(-45deg);
+}
+
+#mm-editorial .more .when-open,
+#mm-editorial .more[open] .when-closed {
+  display: none;
+}
+
+#mm-editorial .more[open] .when-open {
+  display: inline;
+}
+
+#mm-editorial .more[open] summary {
+  margin-bottom: 4px;
 }
 
 #mm-editorial .format {
