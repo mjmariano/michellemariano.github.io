@@ -22,7 +22,7 @@ body {
   --dot: 44px;
   --corner: 0px;
   --gutter: clamp(22px, 5.4cqw, 62px);
-  --book: Baskerville, "Times New Roman", Times, serif;
+  --book: Palatino, "Palatino Linotype", "Book Antiqua", "TeX Gyre Pagella", Georgia, serif;
   --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
   container-type: inline-size;
   text-align: left;
