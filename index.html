@@ -1,144 +1,260 @@
-
-<!DOCTYPE html>
-<html lang="en-US">
-<head>
+<!doctype html>
+<html lang="en">
+  <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
     <title>Michelle Mariano</title>
-    <meta name="description" content="New York bred, Baltimore based. Lover of ideas, mornings, and coasts. Believer in the good fight and the common good.">
-    <meta name="keywords" content="Michelle Mariano, Michelle Mariano Portfolio, Michelle Mariano Homepage">
-    <meta property="og:url" content="http://michellemariano.com">
+    <meta name="description" content="Selected writing, editing, and grant work by Michelle Mariano, a Baltimore-based writer, editor, and nonprofit leader.">
+    <link rel="canonical" href="https://michellemariano.com/">
+    <meta property="og:url" content="https://michellemariano.com/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Michelle Mariano">
-    <meta property="og:title" content="Michelle Mariano | Writer - Editor - Content Strategist">
-    <meta property="og:description" content="New York bred, Baltimore based. Lover of ideas, mornings, and coasts. Believer in the good fight and the common good.">
-    <meta property="og:image" content="assets/headshot.jpg">
+    <meta property="og:title" content="Michelle Mariano | Writer, Editor, Nonprofit Leader">
+    <meta property="og:description" content="Selected writing, editing, and grant work by Michelle Mariano, a Baltimore-based writer, editor, and nonprofit leader.">
+    <meta property="og:image" content="https://michellemariano.com/images/michelle-mariano.jpg">
     <meta property="og:locale" content="en_US">
-    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300" rel="stylesheet" type="text/css">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400" rel="stylesheet" type="text/css">
-    <link rel="stylesheet" href="main.css" type="text/css"/>
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/4.1.1/normalize.min.css">
-    <link rel="shortcut icon" href="assets/favicon.png" type="image/png">
- <!--  <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.2/jquery.min.js"></script> -->
- <script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/script.js" defer></script>
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
 
-  ga('create', 'UA-79206727-1', 'auto');
-  ga('send', 'pageview');
-</script>
-</head>
-    
-<body>
-    <div id="layout" class="pure-g">
-    <div>
-    <div class="left">
-        <div id="headshot">
-            <img src="assets/headshot.jpg" alt="Michelle Mariano Profile Image">
+      ga('create', 'UA-79206727-1', 'auto');
+      ga('send', 'pageview');
+    </script>
+  </head>
+  <body>
+    <div id="mm-editorial">
+      <a class="skip" href="#mm-main">Skip to main content</a>
+
+      <!-- Symbols shared by the header, project links and footer. -->
+      <svg width="0" height="0" aria-hidden="true" focusable="false" class="symbols">
+        <defs>
+          <symbol id="mm-monogram" viewBox="0 0 54 36">
+            <path d="M2 28Q13 5 16 5C19 5 8 30 11 30S28 4 30 5C32 6 19 27 23 28C28 28 38 7 40 9C42 11 31 27 34 28C37 29 44 13 48 13C51 13 43 25 45 27Q47 30 52 23" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"></path>
+          </symbol>
+          <symbol id="mm-mail" viewBox="0 0 24 24">
+            <g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1.25" y="4" width="21.5" height="16" rx="2.4"></rect>
+              <path d="M2 5.25 10.57 12a2.3 2.3 0 0 0 2.86 0L22 5.25"></path>
+            </g>
+          </symbol>
+          <symbol id="mm-linkedin" viewBox="0 0 24 24">
+            <g fill="currentColor"><circle cx="3.05" cy="3.25" r="2.7"></circle><path d="M.7 8H5.4V23H.7ZM8.6 8H13.1V10.06C14.05 8.49 15.79 7.55 18.01 7.55 22.23 7.55 23.65 10.13 23.65 14.12V23H18.95V15.04C18.95 12.87 18.54 11.5 16.43 11.5 14.13 11.5 13.3 13.15 13.3 15.41V23H8.6Z"></path></g>
+          </symbol>
+          <symbol id="mm-north-east" viewBox="0 0 24 24">
+            <path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+          </symbol>
+        </defs>
+      </svg>
+
+      <div class="frame" id="mm-top">
+        <header class="masthead">
+          <h1>
+            <a href="#mm-top" class="name">
+              <svg viewBox="0 0 54 36" aria-hidden="true" focusable="false"><use href="#mm-monogram"></use></svg>Michelle Mariano
+            </a>
+          </h1>
+          <nav aria-label="On this page">
+            <a href="#mm-about">About</a>
+            <a href="#mm-work">Work</a>
+            <a href="#mm-grants">Grant writing</a>
+            <a href="#mm-contact">Contact</a>
+          </nav>
+        </header>
+      </div>
+
+      <main id="mm-main" tabindex="-1">
+        <div class="frame">
+          <section id="mm-about" class="hero" aria-label="About Michelle Mariano">
+            <div class="bio">
+              <p>I’ve spent more than 20 years working as an editor, communications director, and nonprofit executive. I have a PhD in literature and creative writing.</p>
+              <p>I’ve written for Houston Grand Opera donors, edited training materials for juvenile justice professionals, and reviewed poetry for a literary journal.</p>
+              <div class="contacts" role="group" aria-label="Contact Michelle">
+                <a class="circle" href="#mm-contact" aria-label="Contact details">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mm-mail"></use></svg>
+                </a>
+                <a class="circle" href="https://www.linkedin.com/in/michellejmariano/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)">
+                  <svg class="network" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mm-linkedin"></use></svg>
+                </a>
+              </div>
+            </div>
+            <figure>
+              <img class="portrait" src="/images/michelle-mariano.jpg" alt="Michelle Mariano" width="500" height="500">
+              <figcaption>New York bred, Baltimore based.
+                <svg viewBox="0 0 50 12" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true" focusable="false">
+                  <path stroke-width="1.5" d="M1 4 Q7 -1 13 4 T25 4T37 4T49 4M1 9Q7 4 13 9T25 9T37 9T49 9"></path>
+                </svg>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="section work" id="mm-work" aria-labelledby="mm-work-title">
+            <h2 id="mm-work-title">Selected work</h2>
+            <ul class="featured" role="list">
+              <li>
+                <a class="sample" href="https://www.aecf.org/explore/advancing-youth-adult-partnerships" target="_blank" rel="noopener">
+                  <span class="art partners" aria-hidden="true"><img src="/images/youth-adult-partnership.jpg" alt=""></span>
+                  <h3 class="piece">Advancing Youth-Adult Partnership</h3>
+                  <span class="by">The Annie E. Casey Foundation</span>
+                  <span class="credit">Co-author &amp; co-designer<span class="sr-only"> (opens in a new tab)</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="sample" href="https://heyzine.com/flip-book/24b3136152.html" target="_blank" rel="noopener">
+                  <span class="art exhibition" aria-hidden="true"><img src="/images/in-transit.jpg" alt=""></span>
+                  <h3 class="piece">In Transit: The Body as Currency</h3>
+                  <span class="by">ArtWorks for Freedom</span>
+                  <span class="credit">Exhibition catalog editor<span class="sr-only"> (opens in a new tab)</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="sample" href="/Bringing_the_Arts_to_Life_2013.pdf" target="_blank" rel="noopener">
+                  <span class="art arts" aria-hidden="true"><img src="/images/bringing-the-arts-to-life.jpg" alt=""></span>
+                  <h3 class="piece">Bringing the Arts to Life</h3>
+                  <span class="by">Global Alliance for Arts &amp; Health</span>
+                  <span class="credit">Planning &amp; production lead<span class="sr-only"> (PDF, opens in a new tab)</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="sample" href="https://www.aecf.org/work/juvenile-justice/jdai/juvenile-probation-transformation-training-series" target="_blank" rel="noopener">
+                  <span class="art type" aria-hidden="true"><span>Online training series</span></span>
+                  <h3 class="piece">Juvenile Probation Transformation</h3>
+                  <span class="by">The Annie E. Casey Foundation</span>
+                  <span class="credit">Editor<span class="sr-only"> (opens in a new tab)</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="sample" href="/OperaCues_ArtistUnderwriting_Sum14.pdf" target="_blank" rel="noopener">
+                  <span class="art opera" aria-hidden="true"><img src="/images/opera.svg" alt=""></span>
+                  <h3 class="piece">The Best and the Brightest</h3>
+                  <span class="by"><i>Opera Cues</i> · Houston Grand Opera</span>
+                  <span class="credit">Feature writer<span class="sr-only"> (PDF, opens in a new tab)</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="sample" href="https://www.aecf.org/blog/incorporating-equity-into-rapid-cycle-learning" target="_blank" rel="noopener">
+                  <span class="art learning" aria-hidden="true"><img src="/images/rapid-cycle-learning.svg" alt=""></span>
+                  <h3 class="piece">Incorporating Equity Into Rapid-Cycle Learning</h3>
+                  <span class="by">The Annie E. Casey Foundation</span>
+                  <span class="credit">Writer<span class="sr-only"> (opens in a new tab)</span></span>
+                </a>
+              </li>
+            </ul>
+
+            <div class="further">
+              <h3>Further reading</h3>
+              <ul role="list">
+                <li>
+                  <a class="reading" href="https://www.aecf.org/blog/helping-mental-health-clinicians-better-support-adoptive-families" target="_blank" rel="noopener">
+                    <span class="format">Article</span>
+                    <span class="title">Helping Mental Health Clinicians Better Support Adoptive Families</span>
+                    <span class="imprint">The Annie E. Casey Foundation<span class="sr-only"> (opens in a new tab)</span></span>
+                    <svg class="arrow" aria-hidden="true" focusable="false"><use href="#mm-north-east"></use></svg>
+                  </a>
+                </li>
+                <li>
+                  <a class="reading" href="/OperaCues_Patrons_Win_4-1-14.pdf" target="_blank" rel="noopener">
+                    <span class="format">Magazine article</span>
+                    <span class="title">Patrons Circle: A Powerful Vision</span>
+                    <span class="imprint"><i>Opera Cues</i> · Houston Grand Opera<span class="sr-only"> (PDF, opens in a new tab)</span></span>
+                    <svg class="arrow" aria-hidden="true" focusable="false"><use href="#mm-north-east"></use></svg>
+                  </a>
+                </li>
+                <li>
+                  <a class="reading" href="/Unleashed_CullenTheater_Mar14.pdf" target="_blank" rel="noopener">
+                    <span class="format">Donor newsletter</span>
+                    <span class="title">One House, Two Homes</span>
+                    <span class="imprint"><i>Unleashed</i> · Houston Grand Opera<span class="sr-only"> (PDF, opens in a new tab)</span></span>
+                    <svg class="arrow" aria-hidden="true" focusable="false"><use href="#mm-north-east"></use></svg>
+                  </a>
+                </li>
+                <li>
+                  <a class="reading" href="/AWFF_10th_Anniversary_Brochure.pdf" target="_blank" rel="noopener">
+                    <span class="format">Brochure</span>
+                    <span class="title">ArtWorks for Freedom’s 10th Anniversary</span>
+                    <span class="imprint">ArtWorks for Freedom<span class="sr-only"> (PDF, opens in a new tab)</span></span>
+                    <svg class="arrow" aria-hidden="true" focusable="false"><use href="#mm-north-east"></use></svg>
+                  </a>
+                </li>
+                <li>
+                  <a class="reading" href="/Book%20Review_Folding%20a%20River.pdf" target="_blank" rel="noopener">
+                    <span class="format">Book review</span>
+                    <span class="title">The Shifting Landscape of Water</span>
+                    <span class="imprint"><i>Puerto del Sol</i><span class="sr-only"> (PDF, opens in a new tab)</span></span>
+                    <svg class="arrow" aria-hidden="true" focusable="false"><use href="#mm-north-east"></use></svg>
+                  </a>
+                </li>
+                <li>
+                  <a class="reading" href="/sliders/work-sample-slider-1.html" target="_blank" rel="noopener">
+                    <span class="format">Web copy</span>
+                    <span class="title">The Five Pillars of Arts &amp; Health</span>
+                    <span class="imprint">Global Alliance for Arts &amp; Health<span class="sr-only"> (opens in a new tab)</span></span>
+                    <svg class="arrow" aria-hidden="true" focusable="false"><use href="#mm-north-east"></use></svg>
+                  </a>
+                </li>
+                <li>
+                  <a class="reading" href="/Aging%20Across%20America%20Press%20Release.pdf" target="_blank" rel="noopener">
+                    <span class="format">Press release</span>
+                    <span class="title">Global Alliance Announces Tour of <i>Aging Across America</i></span>
+                    <span class="imprint">Global Alliance for Arts &amp; Health<span class="sr-only"> (PDF, opens in a new tab)</span></span>
+                    <svg class="arrow" aria-hidden="true" focusable="false"><use href="#mm-north-east"></use></svg>
+                  </a>
+                </li>
+                <li>
+                  <a class="reading" href="/Africa%20Arts%20Forum%20Executive%20Summary.pdf" target="_blank" rel="noopener">
+                    <span class="format">Executive summary</span>
+                    <span class="title">East–Central Africa Arts &amp; Health Forum</span>
+                    <span class="imprint">Global Alliance for Arts &amp; Health<span class="sr-only"> (PDF, opens in a new tab)</span></span>
+                    <svg class="arrow" aria-hidden="true" focusable="false"><use href="#mm-north-east"></use></svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section id="mm-grants" class="section grants spread" aria-labelledby="mm-grants-title">
             <div>
-          <!--  <div id="headshot-overlay">
-                <a href="https://www.linkedin.com/in/michellejmariano/">High-res</a><span> </span>
-                <a href="https://www.linkedin.com/in/michellejmariano/">headshots</a> -->
-                </div>
-                </div>
-                <h1>Michelle Mariano</h1>
-                <span class="profile-type">writer, editor </span>
-                <span class="profile-type">& content strategist </span>
-        <div id="external-links">
-            <a href="mailto:michelle@digitalborn.org" aria-label="Email Michelle Mariano"><span class="external-link fa fa-envelope-o"></span></a>
-            <a href="https://www.linkedin.com/in/michellejmariano/" target="_blank" aria-label="Michelle Mariano on LinkedIn"><span class="external-link fa fa-linkedin"></span></a>
+              <h2 id="mm-grants-title">Grant writing</h2>
+              <p class="amount">$6 million+</p>
             </div>
+            <div class="prose">
+              <p>That’s how much I’ve helped nonprofits raise from foundations, corporations, and government agencies.</p>
+              <p>Looking for a writing sample? Tell me a little about your organization and the grant you’re pursuing.</p>
+              <a href="#mm-contact" class="go">Request a sample<svg class="arrow down" aria-hidden="true" focusable="false"><use href="#mm-north-east"></use></svg></a>
             </div>
-            
-    <div id="home" class="card">
-        <div id="shortBio">
-            <p>New York bred, Baltimore based. Lover of ideas, mornings, and coasts. Believer in the good fight and the common good.</p> <p>I have a PhD in literature and creative writing and more than twenty years of experience as an editor, communications director, and nonprofit executive.</p></div>
-        <div class="line"></div><div id="portfolio"><div id="portfolio-title"><h2>portfolio</h2></div>
-        <p>I research and produce content for general, trade, and academic audiences, with an affinity for topics in arts and culture, humanities, social sciences, and education. I edit in Chicago, MLA, APA, AP, and GPO. Chicago is my favorite.</p>
-        <ul>
-            <li><span class="sample-type">Editorial projects</span><br />
-            <span class="linky"><a href="https://www.aecf.org/explore/advancing-youth-adult-partnerships" target="_blank">
-            <i>Advancing Youth-Adult Partnership: A Tool Kit for Shared Leadership Across Generations</i></a></span> <span class="sample-date">| The Annie E. Casey Foundation, 2026 (co-author and co-designer)</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/work/juvenile-justice/jdai/juvenile-probation-transformation-training-series" target="_blank">
-            Juvenile Probation Transformation Training Series</a></span> <span class="sample-date">| The Annie E. Casey Foundation (editor)</span><br/>
-            <span class="linky"><a href="https://heyzine.com/flip-book/24b3136152.html" target="_blank">
-            <i>In Transit: The Body as Currency</i> exhibition catalog</a></span> <span class="sample-date">| ArtWorks for Freedom, 2023 (editor)</span><br/>
-            <span class="linky"><a href="/Bringing_the_Arts_to_Life_2013.pdf" target="_blank">
-            <i>Bringing the Arts to Life: A Guide to the Arts and Long-Term Care</i></a></span> <span class="sample-date">| Global Alliance for Arts & Health, 2013 (managed planning and production)</span><br/></p></li>
-            <li><span class="sample-type">Brochures</span><br />
-                <span class="linky"><a href="/AWFF_10th_Anniversary_Brochure.pdf" target="_blank">
-            ArtWorks for Freedom 10th anniversary brochure</a></span> <span class="sample-date">| 2021</span><br/></p>
-            <li><span class="sample-type">Blog posts</span><br />
-                <span class="linky"><a href="https://www.aecf.org/blog/incorporating-equity-into-rapid-cycle-learning" target="_blank">
-           Incorporating Equity Into Rapid-Cycle Learning</a></span> <span class="sample-date">| The Annie E. Casey Foundation, March 20, 2023</span><br/>
-                <span class="linky"><a href="https://www.aecf.org/blog/new-matrix-and-resources-describe-evaluation-practices-that-support-equity" target="_blank">
-          New Matrix Supports Equitable Evaluation Practices</a></span> <span class="sample-date">| The Annie E. Casey Foundation, December 15, 2022</span><br/>
-                <span class="linky"><a href="https://www.aecf.org/blog/framework-and-tool-help-juvenile-justice-agencies-treat-families-as-partner/" target="_blank">
-            Framework and Tool Help Juvenile Justice Agencies Treat Families as Partners</a></span> <span class="sample-date">| The Annie E. Casey Foundation, March 2, 2021</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/report-guides-community-efforts-to-pay-for-prevention-programs/" target="_blank">
-            Report Guides Community Efforts to Pay for Prevention Programs</a></span> <span class="sample-date">| The Annie E. Casey Foundation, February 24, 2021</span><br/>    
-            <span class="linky"><a href="https://www.aecf.org/blog/helping-mental-health-clinicians-better-support-adoptive-families/" target="_blank">
-            Helping Mental Health Clinicians Better Support Adoptive Families</a></span> <span class="sample-date">| The Annie E. Casey Foundation, February 10, 2021</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/survey-identifies-priorities-for-child-welfare-research/" target="_blank">
-            Survey Identifies Priorities for Child Welfare Research</a></span> <span class="sample-date">| The Annie E. Casey Foundation, January 20, 2021</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/by-expanding-family-support-south-carolina-aims-to-reduce-use-of-foster-car/" target="_blank">
-            South Carolina Aims to Expand Family Support, Reduce Use of Foster Care</a></span> <span class="sample-date">| The Annie E. Casey Foundation, January 11, 2021</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/factors-influencing-housing-decisions-among-low-income-families/" target="_blank">
-            Factors Influencing Housing Decisions Among Low-Income Families</a></span> <span class="sample-date">| The Annie E. Casey Foundation, October 27, 2020</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/strategies-for-child-welfare-leaders-facing-post-covid-budget-cuts/" target="_blank">
-            Strategies for Child Welfare Leaders Facing Post-COVID Budget Cuts</a></span> <span class="sample-date">| The Annie E. Casey Foundation, October 6, 2020</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/step-by-step-guide-on-using-equity-principles-in-social-science-research/" target="_blank">
-            Step-by-Step Guide on Using Equity Principles in Social Science Research</a></span> <span class="sample-date">| The Annie E. Casey Foundation, October 6, 2019</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/incorporating-racial-equity-in-data-sharing-in-broward-county-florida/" target="_blank">
-            Incorporating Racial Equity in Data Sharing in Broward County, Florida</a></span> <span class="sample-date">| The Annie E. Casey Foundation, October 4, 2019</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/results-count-realizes-gains-in-reading-and-math-proficiency/" target="_blank">
-            Results Count Realizes Gains in Reading and Math Proficiency</a></span> <span class="sample-date">| The Annie E. Casey Foundation, September 13, 2019</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/southern-lawmakers-learn-what-works-in-juvenile-justice-reform/" target="_blank">
-            Southern Lawmakers Learn What Works in Juvenile Justice Reform</a></span> <span class="sample-date">| The Annie E. Casey Foundation, August 6, 2019</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/national-academies-adolescent-science-should-transform-systems/" target="_blank">
-            National Academies: Adolescent Science Should Transform Systems</a></span> <span class="sample-date">| The Annie E. Casey Foundation, August 2, 2019</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/adding-a-precision-approach-to-culturally-informed-home-visiting/" target="_blank">
-            Adding a Precision Approach to Culturally Informed Home Visiting</a></span> <span class="sample-date">| The Annie E. Casey Foundation, June 8, 2019</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/census-2020-new-research-identifies-factors-linked-to-undercounting-kids/" target="_blank">
-            Census 2020: New Research Identifies Factors Linked to Undercounting Kids</a></span> <span class="sample-date">| The Annie E. Casey Foundation, April 12, 2019</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/emerging-scholars-explore-role-of-neighborhood-norms-in-kids-activities/" target="_blank">
-            Emerging Scholars Explore Role of Neighborhood Norms in Kids’ Activities</a></span> <span class="sample-date">| The Annie E. Casey Foundation, April 2, 2019</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/pursuing-the-equitable-implementation-of-effective-programs/" target="_blank">
-            Pursuing the Equitable Implementation of Effective Programs</a></span> <span class="sample-date">| The Annie E. Casey Foundation, February 12, 2019</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/a-blueprint-for-embedding-evidence-based-programs-in-child-welfare/" target="_blank">  
-            A Blueprint for Embedding Evidence-Based Programs in Child Welfare</a></span> <span class="sample-date">| The Annie E. Casey Foundation, September 18, 2018</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/video-series-helps-organizations-learn-to-build-evidence-in-five-steps/" target="_blank">Video Series Helps Organizations Learn to Build Evidence in Five Steps</a></span> <span class="sample-date">| The Annie E. Casey Foundation, July 22, 2018</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/home-visiting-program-shows-benefits-for-young-justice-involved-mothers/" target="_blank">Home-Visiting Program Shows Benefits for Young Justice-Involved Mothers</a></span> <span class="sample-date">| The Annie E. Casey Foundation, July 13, 2018</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/database-offers-resources-for-extending-foster-care-for-older-youth/" target="_blank">Database Offers Resources for Extending Foster Care for Older Youth</a></span> <span class="sample-date">| The Annie E. Casey Foundation, July 9, 2018</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/early-childhood-leaders-benefit-from-results-based-accountability/" target="_blank">Early Childhood Leaders Benefit From Results-Based Accountability</a></span> <span class="sample-date">| The Annie E. Casey Foundation, July 6, 2018</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/helping-young-people-in-foster-care-heal-from-trauma-and-build-resilience/" target="_blank">Helping Young People in Foster Care Heal From Trauma and Build Resilience</a></span> <span class="sample-date">| The Annie E. Casey Foundation, May 17, 2018</span><br/>
-            <span class="linky"><a href="https://www.aecf.org/blog/making-public-systems-work-better-for-immigrant-families/" target="_blank">Making Public Systems Work Better for Immigrant Families</a></span> <span class="sample-date">| The Annie E. Casey Foundation, April 27, 2018</span><br/>
-            <span class="linky"><a href="http://www.aecf.org/blog/food-banks-demonstrate-the-power-of-community-engagement-for-results/" target="_blank">Food Banks Demonstrate the Power of Community Engagement</a></span> <span class="sample-date">| The Annie E. Casey Foundation, March 16, 2018</span><br/>
-            <span class="linky"><a href="http://www.aecf.org/blog/working-with-casey-oklahoma-doubles-its-number-of-licensed-foster-care-beds/" target="_blank">Oklahoma Doubles Number of Licensed Foster Care Beds</a></span> <span class="sample-date">| The Annie E. Casey Foundation, February 21, 2018</span><br/>
-            <span class="linky"><a href="http://www.aecf.org/blog/new-funds-for-work-connecting-systems-for-justice-involved-young-people/" target="_blank">New Funds for Work</a></span> <span class="sample-date">| The Annie E. Casey Foundation, January 9, 2018</span><br/>
-            <span class="linky"><a href="http://www.aecf.org/blog/brain-frames-short-tools-for-positive-interactions-with-youth-in-foster-car" target="_blank">Brain Frames</a></span> <span class="sample-date">| The Annie E. Casey Foundation, December 19, 2017</span><br/>
-            <span class="linky"><a href="http://www.aecf.org/blog/whats-standing-in-the-way-of-evidence-based-programs/" target="_blank">What’s Standing in the Way of Evidence-Based Programs?</a></span> <span class="sample-date">| The Annie E. Casey Foundation, November 15, 2017</span><br/>
-            <span class="linky"><a href="http://www.aecf.org/blog/strengthening-the-federal-infrastructure-for-evidence-based-policymaking/" target="_blank">Strengthening Federal Infrastructure for Evidence-Based Policymaking</a></span> <span class="sample-date">| The Annie E. Casey Foundation, November 6, 2017</span><br/>
-            <span class="linky"><a href="http://www.aecf.org/blog/eight-strategies-for-funding-the-implementation-of-child-welfare-programs/" target="_blank">Eight Strategies for Funding Child Welfare Programs</a></span> <span class="sample-date">| The Annie E. Casey Foundation, October 18, 2017</span></p></li>
-            <li><span class="sample-type">Magazine articles</span><p><a  href="/OperaCues_Patrons_Win_4-1-14.pdf" target="_blank">Patrons Circle: A Powerful Vision</a> <span class="sample-date">| <i>Opera Cues</i>, Winter 2014</span><br/>
-            <span class="linky"><a href="/OperaCues_ArtistUnderwriting_Sum14.pdf" target="_blank">The Best and the Brightest</a></span> <span class="sample-date">| <i>Opera Cues</i>, Summer 2014</span></p></li>
-
-            <li><span class="sample-type">Donor newsletter</span><p><a href="/Unleashed_CullenTheater_Mar14.pdf" target="_blank">One House, Two Homes</a> <span class="sample-date">| <i>Unleashed</i>, March 2014</span></p></li>
-            <li><span class="sample-type">Web copy</span><p><a href="/sliders/work-sample-slider-1.html" target="_blank">The Five Pillars of Arts & Health</a> <span class="sample-date">| February 2013</span></p></li>
-            <li><span class="sample-type">Press release</span><p><a href="/Aging Across America Press Release.pdf" target="_blank">Global Alliance for Arts & Health Announces Tour</a> of <i>Aging Across America</i> <span class="sample-date">| November 2012</span></p></li>
-            <li><span class="sample-type">Final report</span><p> <a href="/Africa Arts Forum Executive Summary.pdf" target="_blank">Executive summary</a> of the 2011  East&ndash;Central Africa Arts & Health Forum, held in Kigali, Rwanda <span class="sample-date">| November 2011</span></p></li> 
-            <li><span class="sample-type">Book review</span><p><a href="/Book Review_Folding a River.pdf" target="_blank">The Shifting Landscape of Water</a> <span class="sample-date">| <i>Puerto del Sol</i>, Winter 2009 </span></p></li>
-      
-            
-        <p>I also write <span class="sample-type">grants</span>. I’ve successfully raised more than $6 million in support from government agencies, corporations, and foundations. <a href="mailto:michelle@digitalborn.org">Contact me</a> for samples.</p>
-            
-</ul>
-</div>
-</div>
+          </section>
         </div>
+      </main>
+
+      <div class="frame">
+        <footer>
+          <section id="mm-contact" class="section end spread" aria-labelledby="mm-contact-title">
+            <h2 id="mm-contact-title">Get in touch</h2>
+            <address>
+              <a href="mailto:michelle@digitalborn.org">
+                <span class="circle" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#mm-mail"></use></svg></span>
+                <span class="address"><span class="sr-only">Email </span>michelle@digitalborn.org</span>
+              </a>
+              <a href="https://www.linkedin.com/in/michellejmariano/" target="_blank" rel="noopener">
+                <span class="circle" aria-hidden="true"><svg class="network" viewBox="0 0 24 24" focusable="false"><use href="#mm-linkedin"></use></svg></span>
+                LinkedIn<span class="sr-only"> (opens in a new tab)</span><svg class="arrow" aria-hidden="true" focusable="false"><use href="#mm-north-east"></use></svg>
+              </a>
+            </address>
+          </section>
+          <div class="baseline">
+            <a href="#mm-top" class="name">
+              <svg viewBox="0 0 54 36" aria-hidden="true" focusable="false"><use href="#mm-monogram"></use></svg>Michelle Mariano
+            </a>
+            <a class="go" href="#mm-top">Back to top<svg class="arrow up" aria-hidden="true" focusable="false"><use href="#mm-north-east"></use></svg></a>
+          </div>
+        </footer>
+      </div>
     </div>
-</body>
+  </body>
 </html>
