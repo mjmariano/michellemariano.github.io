@@ -1,7 +1,7 @@
-/* Colors: warm white, always (no dark mode). */
+/* Colors: light warm grey, always (no dark mode). */
 :root {
   color-scheme: light;
-  --paper: #fbf9f3;
+  --paper: #f0eeea;
   --ink: #1a2231;
   --soft: #4f5864;
   --rule: #c8c7c0;
