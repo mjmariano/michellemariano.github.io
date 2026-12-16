@@ -739,7 +739,11 @@ body {
   }
 
   #mm-editorial .work h2 {
-    padding: 16px 0 4px;
+    padding: 16px 0 12px;
+  }
+
+  #mm-editorial .intro {
+    margin-top: 0;
   }
 
   #mm-editorial .featured {
