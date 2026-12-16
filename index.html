@@ -30,8 +30,6 @@
   </head>
   <body>
     <div id="mm-editorial">
-      <a class="skip" href="#mm-main">Skip to main content</a>
-
       <!-- Symbols shared by the header, project links and footer. -->
       <svg width="0" height="0" aria-hidden="true" focusable="false" class="symbols">
         <defs>
@@ -50,25 +48,10 @@
         </defs>
       </svg>
 
-      <div class="frame" id="mm-top">
-        <header class="masthead">
-          <h1>
-            <a href="#mm-top" class="name">
-              Michelle Mariano
-            </a>
-          </h1>
-          <nav aria-label="On this page">
-            <a href="#mm-about">About</a>
-            <a href="#mm-work">Work</a>
-            <a href="#mm-grants">Grant writing</a>
-            <a href="#mm-contact">Contact</a>
-          </nav>
-        </header>
-      </div>
-
-      <main id="mm-main" tabindex="-1">
-        <div class="frame">
-          <section id="mm-about" class="hero" aria-label="About Michelle Mariano">
+      <main>
+        <div class="frame" id="mm-top">
+          <section id="mm-about" class="hero" aria-labelledby="mm-name">
+            <h1 id="mm-name" class="hero-name">Michelle Mariano</h1>
             <div class="bio">
               <p>I’ve spent more than 20 years working as an editor, communications director, and nonprofit executive. I have a PhD in literature and creative writing.</p>
               <p>I’ve written for Houston Grand Opera and the Annie E. Casey Foundation, and managed production at Random House and directed journals at Heldref Publications.</p>

@@ -129,9 +129,26 @@ body {
 #mm-editorial .hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 31.5%;
+  grid-template-rows: 1fr auto auto 1fr;
+  grid-template-areas: ". photo" "name photo" "bio photo" ". photo";
   column-gap: 6%;
-  align-items: center;
-  padding: clamp(26px, 3.5cqw, 43px) 0;
+  padding: clamp(36px, 5.5cqw, 72px) 0 clamp(26px, 3.5cqw, 43px);
+}
+
+#mm-editorial .hero-name {
+  grid-area: name;
+  font: 500 clamp(32px, 3.9cqw, 48px)/1.05 var(--book);
+  letter-spacing: -0.04em;
+  margin-bottom: clamp(14px, 1.7cqw, 22px);
+}
+
+#mm-editorial .hero .bio {
+  grid-area: bio;
+}
+
+#mm-editorial .hero figure {
+  grid-area: photo;
+  align-self: center;
 }
 
 #mm-editorial .hero p {
@@ -556,10 +573,25 @@ body {
 
   #mm-editorial .hero {
     display: flex;
-    flex-direction: column-reverse;
+    flex-direction: column;
     align-items: stretch;
     gap: 20px;
-    padding: 24px 0 28px;
+    padding: 28px 0 28px;
+  }
+
+  #mm-editorial .hero-name {
+    order: 1;
+    margin-bottom: 0;
+    font-size: 34px;
+  }
+
+  #mm-editorial .hero figure {
+    order: 2;
+    align-self: stretch;
+  }
+
+  #mm-editorial .hero .bio {
+    order: 3;
   }
 
   #mm-editorial .hero figure {
@@ -641,7 +673,7 @@ body {
   }
 
   #mm-editorial .hero {
-    padding: 22px 0 26px;
+    padding: 24px 0 26px;
   }
 
   #mm-editorial .contacts {
