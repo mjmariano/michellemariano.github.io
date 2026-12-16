@@ -99,12 +99,6 @@ body {
   white-space: nowrap;
 }
 
-#mm-editorial .name svg {
-  height: 1.05em;
-  width: 1.5em;
-  color: var(--blue);
-}
-
 #mm-editorial .masthead nav {
   display: flex;
   align-items: center;
@@ -203,14 +197,6 @@ body {
   font: italic 400 clamp(14px, 1.63cqw, 18px)/1.25 var(--book);
   margin-top: 11px;
   white-space: nowrap;
-}
-
-#mm-editorial figcaption svg {
-  flex: 1;
-  width: 36px;
-  max-width: 48px;
-  height: 12px;
-  color: var(--blue);
 }
 
 /* Selected work */
@@ -551,10 +537,6 @@ body {
     white-space: normal;
   }
 
-  #mm-editorial figcaption svg {
-    display: none;
-  }
-
   #mm-editorial .reading {
     grid-template-columns: 20% 1fr 22% 18px;
     gap: 13px;
@@ -731,9 +713,6 @@ body {
     gap: 12px;
   }
 
-  #mm-editorial .baseline .name svg {
-    display: none;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
